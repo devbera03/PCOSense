@@ -61,15 +61,15 @@ the upload really is an ultrasound scan.
 ## 🧠 How it works
 
 ```mermaid
-flowchart LR
-    A[Upload image] --> B{Type and size OK?<br>JPG, PNG, BMP, WEBP<br>up to 10 MB}
-    B -- no --> X[Error message]
-    B -- yes --> C{Colour and<br>brightness rules}
-    C -- fail --> X
-    C -- pass --> D{Ultrasound<br>detector CNN}
-    D -- not a scan --> X
-    D -- scan --> E[PCOS CNN<br>128 x 128 RGB]
-    E --> F[Result and<br>confidence score]
+flowchart TD
+    A([Upload image]) --> B{File type and size OK?<br>JPG, PNG, BMP, WEBP, up to 10 MB}
+    B -- yes --> C{Passes colour and<br>brightness rules?}
+    C -- yes --> D{Ultrasound detector CNN:<br>is it a scan?}
+    D -- yes --> E[PCOS classifier CNN]
+    E --> F([Result: Infected / Not Infected<br>with confidence score])
+    B -- no --> X([Error message])
+    C -- no --> X
+    D -- no --> X
 ```
 
 | Model | File | Input | Architecture |
