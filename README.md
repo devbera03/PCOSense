@@ -20,6 +20,7 @@ The frontend (website) and backend (Flask API + model) live in **one project** a
 PCOSense/
 ├── app.py                  # Flask server: serves the website AND the /predict API
 ├── requirements.txt        # Runtime dependencies
+├── LICENSE                 # MIT License
 ├── run.bat                 # One-click local start (creates venv, installs, runs)
 ├── docs/screenshots/       # Screenshots used in this README
 ├── model/
@@ -106,3 +107,9 @@ For educational purposes only. Not a substitute for professional medical diagnos
 ## Author
 
 Dev Bera
+
+## License
+
+The source code and trained models are released under the [MIT License](LICENSE).
+The images in `PCOS (Tarin Dataset)` are not covered by this license; they remain under the
+terms of their original source.
