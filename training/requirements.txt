@@ -1,0 +1,6 @@
+# Extra dependencies needed only for training/train.py
+-r ../requirements.txt
+matplotlib==3.9.4
+pillow==11.2.1
+scikit-learn==1.6.1
+seaborn==0.13.2

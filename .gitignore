@@ -1,0 +1,17 @@
+# Python virtual environment (recreated by run.bat)
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Temporary files from training
+*.tmp.h5
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,9 @@
+Ultrasound detector trained 2026-12-02 03:57 (102.3 min)
+Training: 6376 scans, 12000 non-scans; photos used: 216
+Test: 798 unseen scans (half of them rotated copies), 2000 non-scans (photo crops come from 54 held-out photos)
+
+threshold 0.5: scans accepted 1.0000, non-scans rejected 0.9990 (photos 0.9977, synthetic 1.0000)
+threshold 0.7: scans accepted 1.0000, non-scans rejected 0.9990 (photos 0.9977, synthetic 1.0000)
+threshold 0.9: scans accepted 1.0000, non-scans rejected 0.9990 (photos 0.9977, synthetic 1.0000)
+
+All 3985 unique dataset scans accepted at threshold 0.5: 0.9997

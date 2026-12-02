@@ -1,0 +1,24 @@
+PCOSense model training results
+Trained: 2026-12-01 21:03  (4.9 min)
+Dataset: D:\PCOSense\PCOS (Tarin Dataset)
+Files: 11784, unreadable: 0, duplicates removed: 7797, conflicting-label groups dropped: 2, unique images used: 3985
+Split [train, val, test] per class: {'Infected': [2222, 476, 477], 'Non - Infected': [567, 122, 121]}
+Epochs run: 18, best epoch (lowest validation loss): 12
+
+Test accuracy: 0.9749
+ROC AUC: 0.9965
+PR AUC: 0.9991
+
+Confusion matrix (rows = true, cols = predicted; order ['Infected', 'Non - Infected']):
+[[467  10]
+ [  5 116]]
+
+Classification report:
+                precision    recall  f1-score   support
+
+      Infected     0.9894    0.9790    0.9842       477
+Non - Infected     0.9206    0.9587    0.9393       121
+
+      accuracy                         0.9749       598
+     macro avg     0.9550    0.9689    0.9617       598
+  weighted avg     0.9755    0.9749    0.9751       598

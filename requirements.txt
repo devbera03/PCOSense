@@ -1,0 +1,7 @@
+# Runtime dependencies (Python 3.10 - 3.12; TensorFlow does not support newer Python yet)
+Flask==3.1.1
+flask-cors==6.0.0
+numpy==2.0.2
+opencv-python-headless==4.11.0.86
+tensorflow==2.19.0
+ml_dtypes==0.5.1  # newer 0.7.x DLL is blocked by Windows Smart App Control
