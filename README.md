@@ -6,6 +6,14 @@ A web app that detects PCOS indicators in ultrasound images using a CNN (TensorF
 
 The frontend (website) and backend (Flask API + model) live in **one project** and run with **one command**.
 
+## Screenshots
+
+| Home page | Upload an ultrasound scan |
+|---|---|
+| ![Home page](docs/screenshots/home.jpg) | ![Upload page](docs/screenshots/upload.jpg) |
+| **Image preview** | **Detection result** |
+| ![Image preview before analysis](docs/screenshots/preview.jpg) | ![Detection result with confidence score](docs/screenshots/result.jpg) |
+
 ## Project structure
 
 ```
@@ -13,6 +21,7 @@ PCOSense/
 ├── app.py                  # Flask server: serves the website AND the /predict API
 ├── requirements.txt        # Runtime dependencies
 ├── run.bat                 # One-click local start (creates venv, installs, runs)
+├── docs/screenshots/       # Screenshots used in this README
 ├── model/
 │   ├── final_model.h5      # Trained PCOS model
 │   └── ultrasound_check.h5 # Trained detector that rejects non-ultrasound images
